@@ -24,7 +24,7 @@ Document authorized provisioning, changes and deprovisioning with approval and c
 ## 4. Evidence
 | Evidence ID | Link |
 |---|---|
-| E-01 | [Screenshot]()|
+| E-01 | [Screenshot](https://github.com/bashseeker-art/Joiner-Mover-Leaver-Workflow/blob/main/Screenshot/Joiner.png)|
 
 ## 5. Findings and analysis
 [What did you observe? Distinguish observed facts from hypotheses.]
